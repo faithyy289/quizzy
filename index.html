@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff5fa">
+    <meta name="description" content="Quizzy - Play fun quizzes, learn new things and earn rewards.">
+    <title>Quizzy - Play and Learn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+
+        <header class="topbar">
+            <button class="brand" data-action="home">✨ Quizzy</button>
+
+            <div class="header-actions">
+                <div class="coins">🪙 <span id="coins">0</span></div>
+                <button class="profile-button" data-action="profile" aria-label="Profile">👤</button>
+            </div>
+        </header>
+
+        <main id="app-content" aria-live="polite"></main>
+
+        <nav class="bottom-nav">
+            <button data-action="home">🏠<small>Home</small></button>
+            <button data-action="leaderboard">🏆<small>Rank</small></button>
+            <button data-action="achievements">🎖️<small>Awards</small></button>
+            <button data-action="profile">👤<small>Profile</small></button>
+        </nav>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
